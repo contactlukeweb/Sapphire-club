@@ -1,0 +1,7 @@
+{
+  "name": "Sapphire Gold Coast",
+  "description": "Premium nightlife and adult entertainment venue in Gold Coast, Australia. Features VIP services, private lounges, and a luxury AI Concierge.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
